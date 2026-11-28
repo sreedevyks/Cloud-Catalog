@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101d3a, #244b75);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 45px;
+            border-radius: 18px;
+            max-width: 650px;
+            width: 90%;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+
+        .student {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 25px 0;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            background: #38bdf8;
+            color: #10243d;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: white;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Enterprise Cloud Service Catalog</h1>
+
+        <p>
+            Explore cloud computing services and
+            access application health information.
+        </p>
+
+        <div class="student">
+            <h3>Student Details</h3>
+            <p><strong>Name:</strong> Sreedevy KS</p>
+            <p><strong>Roll Number:</strong> 23UDM8564</p>
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="window.location.href='/api/services'">
+                View Cloud Services
+            </button>
+
+            <button onclick="window.location.href='/api/status'">
+                Check System Status
+            </button>
+
+        </div>
+
+        <footer>
+            Cloud Computing Project | Node.js & Express.js
+        </footer>
+
+    </div>
+
+</body>
+</html>
